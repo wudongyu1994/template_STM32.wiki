@@ -1,7 +1,6 @@
 
 # 目录结构
-
-![tree](/tree.png)
+[[img/tree.png]]
 HARDWARE目录——放置外设相关文件
 SYSTEM目录——放置系统相关驱动文件
 README目录——放置说明文件
